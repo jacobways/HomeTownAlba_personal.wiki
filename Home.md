@@ -9,7 +9,7 @@ HomeTownAlba는 지도를 통해 우리동네 아르바이트 정보를 제공�
 
 편리한 위치 기반 서비스를 통해 가까운 일자리를 찾아보세요!
 
-링크 : https://www.hometownalba.com/
+링크 : https://d1rnqr5s6wcz28.cloudfront.net/
 
 ***
 
